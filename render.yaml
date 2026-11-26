@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: fridge-chef
+    env: python
+    buildCommand: ""
+    startCommand: python3 server.py $PORT
+    healthCheckPath: /api/health
